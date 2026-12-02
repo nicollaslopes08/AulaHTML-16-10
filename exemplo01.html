@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex-box</title>
+
+    <style>
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+              align-items: flex-start;
+              gap: 200px;
+              flex-grow: 100;
+   
+        }
+
+        .item{
+            border: 1px solid black;
+            padding: 10px;
+            background-color: aquamarine;
+          order: 3;
+        }
+
+        .item2{
+            background-color: antiquewhite;
+            order: 1;
+        }
+
+        .item4{
+            background-color: blue;
+            order: 3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class=" container item4">4</div>
+        
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,44 @@
+.header {
+  background-color: #333333;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  
+}
+
+.conteudo{
+  background-color: #8c8f93; 
+  color: #000000;
+  padding: 15px;
+  flex: 2;
+}
+
+.menu-lateral-esquerda{
+  background-color: #a24a27; 
+  color: #000000;
+  padding: 15px;
+  flex: 1; 
+}
+
+.menu-lateral-direito{
+  background-color: #a24a27; 
+  color: #000000;
+  padding: 15px;
+  flex: 1; 
+}
+
+.rodape {
+  background-color: #333333;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.container{
+  display: flex;
+  gap: 10px; 
+  min-height: 700px;
+
+}
